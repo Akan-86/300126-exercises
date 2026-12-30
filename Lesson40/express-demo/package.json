@@ -1,0 +1,21 @@
+{
+  "name": "lesson-40-express-users-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lesson 40 practical assignment: Express users API",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
